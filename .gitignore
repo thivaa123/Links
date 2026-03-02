@@ -1,0 +1,15 @@
+# Ignore the compiled program (the .exe)
+*.exe
+
+# Ignore Mac/Linux executables
+*.out
+
+# Ignore intermediate build files
+*.o
+*.obj
+
+# Ignore the VS Code settings folder (keeps your personal setup private)
+.vscode/
+
+# Ignore debug files
+*.pdb
